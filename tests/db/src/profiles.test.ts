@@ -53,7 +53,7 @@ describe("the profiles table (after every migration)", () => {
       await Promise.all(statements.map((s) => db.exec(s)));
     }
     const { rows } = await db.query<{ email: string }>("select email from profiles order by id");
-    expect(rows.map((r) => r.email)).toEqual(["rauchg@vercel.com", "lee@vercel.com", "stey@vercel.com"]);
+    expect(rows.map((r) => r.email)).toEqual(["amara@example.com", "kenji@example.com", "sofia@example.com"]);
   });
 
   it("applies the table migration again without harm", async () => {

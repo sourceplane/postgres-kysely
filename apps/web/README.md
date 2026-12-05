@@ -1,7 +1,7 @@
 # @app/web — the Postgres + Kysely page on Cloudflare Workers
 
-Vercel's [Postgres + Kysely Next.js Starter](https://github.com/vercel/examples/tree/main/storage/postgres-kysely)
-([demo](https://postgres-kysely.vercel.app/)): one page that selects every
+Vercel's [Postgres + Kysely Next.js Starter](https://github.com/vercel/examples/tree/main/storage/postgres-kysely):
+one page that selects every
 row of a `profiles` table through [Kysely](https://kysely.dev/) and shows how
 long the query took. Here it is built by
 [`@opennextjs/cloudflare`](https://opennext.js.org/cloudflare) into one
